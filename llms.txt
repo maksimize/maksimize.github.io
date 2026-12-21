@@ -1,0 +1,58 @@
+# Mahmoud Adel
+
+> Engineering manager for platform engineering, based in Stockholm, Sweden. Leads the platform
+> engineering team at Tacton (B2B SaaS, CPQ software); the engineering department doubled in
+> size without the platform team growing. Is moving the platform from ticket-driven infrastructure work to
+> self-service for product teams. 15 years in tech, the last 10 in platform, DevOps and cloud;
+> 6 leading teams, 3 as an engineering manager. Leads AI adoption across engineering and runs AI agents in production
+> (on-call triage, vulnerability ranking).
+
+Self-service through AI: engineers ask an agent for what they need (AWS access, repository
+onboarding to release CI or AI review, production change requests) and the agent does it through
+the platform's paved paths (GitOps merge requests, SSO roles, developer portal via MCP), under the
+same guardrails and review as a person.
+
+AI and agents: AI on-call agent in production (triages alerts read-only, proposes
+infrastructure-as-code fixes as merge requests); security agent ranking container vulnerabilities
+by exploitation and exposure; agent tooling for engineering management; shared agent skills, AI
+review on merge requests and usage telemetry for engineering; platform team runs the AWS Bedrock
+infrastructure behind the product's AI features.
+
+Focus: platform as a product, team leadership (hiring, 1:1s, performance, career development),
+reliability (incident management, SLOs), compliance (owns the platform controls and audits for
+ISO/IEC 27001 and SOC 2 Type II), cloud cost ownership. Stack: AWS, Kubernetes, Argo CD,
+Backstage, Terraform.
+
+Previous roles: Platform Engineer Team Lead at Warner Bros. Discovery (SRE/DevOps engineer from
+Oct 2020, team lead Apr 2022 – Dec 2023); Senior DevOps Engineer at Ericsson (2020) and Cloud
+Engineer, DevOps Advocate at Tele2 (2019–2020), both as a consultant with ALTEN Sweden; Cloud
+Engineering Manager at iPrice Group, Kuala Lumpur (2016–2019, team manager from 2017). Earlier:
+co-founder of Systex Digital Solutions, Cairo (2011–2014); CTO at Tapway, Malaysia (2016).
+
+Certifications: Strategic Leadership and Management Specialization, University of Illinois
+(2026); Leadership Principles, Harvard Business School Online (2025); AWS Certified Solutions
+Architect – Professional (2019, renewed 2023).
+
+## Key facts
+
+- Name: Mahmoud Adel
+- Role: Engineering Manager, Platform Engineering at Tacton (since January 2024)
+- Experience: 15 years in tech (since 2011), the last 10 in platform and cloud; 6 leading teams, 3 as an engineering manager
+- Location: Stockholm, Sweden
+- Known for: self-service through AI; AI agents in production; leading AI adoption across engineering
+- Contact: mahmoud.adel@gmail.com, https://www.linkedin.com/in/engmaf/
+- Updated: 2026-12-21
+
+## Profile
+
+- [Resume (Markdown)](https://mahmoud.se/resume.md): full work history, skills, certifications
+- [Resume (HTML)](https://mahmoud.se/resume/): same content with schema.org Person data
+- [Resume (PDF)](https://mahmoud.se/resume/mahmoud-adel-resume.pdf)
+- [LinkedIn](https://www.linkedin.com/in/engmaf/)
+- [GitHub](https://github.com/maksimize)
+
+## Notes
+
+- [All notes](https://mahmoud.se/posts/): dated notes on platform engineering and running a team
+- [Build the next tools for agents first](https://mahmoud.se/posts/2026-12-21-build-for-agents-first.html) (2026-12-21): agents now drive Jira and GitLab through their APIs; new tools should be API and MCP first, with the UI for review
+- [Atom feed](https://mahmoud.se/feed.xml)

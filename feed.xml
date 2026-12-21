@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Mahmoud Adel — Notes</title>
+  <link href="https://mahmoud.se/posts/"/>
+  <link rel="self" href="https://mahmoud.se/feed.xml"/>
+  <id>https://mahmoud.se/</id>
+  <updated>2026-12-21T00:00:00Z</updated>
+  <author><name>Mahmoud Adel</name><uri>https://mahmoud.se/</uri></author>
+  <entry>
+    <title>Build the next tools for agents first</title>
+    <link href="https://mahmoud.se/posts/2026-12-21-build-for-agents-first.html"/>
+    <id>https://mahmoud.se/posts/2026-12-21-build-for-agents-first.html</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Most of my Jira and GitLab work now goes through AI agents. The UI has become the review screen. New tools should start with the API and an MCP server.</summary>
+  </entry>
+</feed>

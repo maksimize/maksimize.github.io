@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build the next tools for agents first — Mahmoud Adel</title>
+  <meta name="description" content="Most of my Jira and GitLab work now goes through AI agents. The UI has become the review screen. New tools should start with the API and an MCP server.">
+  <link rel="canonical" href="https://mahmoud.se/posts/2026-12-21-build-for-agents-first.html">
+  <meta name="author" content="Mahmoud Adel">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="preload" href="/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:site_name" content="Mahmoud Adel">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-21">
+  <meta property="article:author" content="https://mahmoud.se/">
+  <meta property="og:title" content="Build the next tools for agents first">
+  <meta property="og:description" content="Most of my Jira and GitLab work now goes through AI agents. The UI has become the review screen. New tools should start with the API and an MCP server.">
+  <meta property="og:url" content="https://mahmoud.se/posts/2026-12-21-build-for-agents-first.html">
+  <meta property="og:image" content="https://mahmoud.se/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/atom+xml" title="Mahmoud Adel — Notes" href="/feed.xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Build the next tools for agents first",
+    "description": "Most of my Jira and GitLab work now goes through AI agents. The UI has become the review screen. New tools should start with the API and an MCP server.",
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "image": "https://mahmoud.se/img/og.png",
+    "mainEntityOfPage": "https://mahmoud.se/posts/2026-12-21-build-for-agents-first.html",
+    "isPartOf": { "@id": "https://mahmoud.se/posts/#blog" },
+    "url": "https://mahmoud.se/posts/2026-12-21-build-for-agents-first.html",
+    "keywords": ["AI agents", "MCP", "platform engineering", "developer experience", "API design"],
+    "author": { "@id": "https://mahmoud.se/#person", "name": "Mahmoud Adel", "url": "https://mahmoud.se/" }
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="home" href="/">Mahmoud Adel</a>
+      <a href="/resume/">Resume</a>
+      <a href="/posts/">Notes</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h1>Build the next tools for agents first</h1>
+      <p class="meta"><time datetime="2026-12-21">2026-12-21</time></p>
+
+      <p>A year ago, most of my Jira work happened in its web UI: creating tickets, linking them, moving them across the board, grooming epics. Today almost all of it goes through an AI agent. I describe the work, and the agent creates the ticket with the right parent, labels and links, and moves it when the merge request lands. I open the Jira UI to check, not to work.</p>
+
+      <p>The same happened with GitLab and GitHub. Agents open merge requests, read pipeline failures, answer review comments and summarise what changed. I see the same shift in the engineers and colleagues I work with.</p>
+
+      <h2>The UI is becoming the review screen</h2>
+      <p>These tools were built for people clicking through screens. Agents use them through their APIs. The UI is still there, but its job has changed: it is where a person checks what an agent did and approves it.</p>
+      <p>That changes what a good tool looks like.</p>
+
+      <h2>What agent-first means</h2>
+      <p>When I look at a new internal tool or product now, I check six things:</p>
+      <ol>
+        <li><strong>Everything is in the API.</strong> If an action exists only in the UI, the agent stops and a person goes back to clicking.</li>
+        <li><strong>An MCP server is a first-class surface.</strong> Versioned and documented like the API, not a side project.</li>
+        <li><strong>Errors say what is wrong.</strong> An agent can recover from "parent epic is closed". It can't recover from "400 Bad Request".</li>
+        <li><strong>Access is scoped per agent.</strong> Read-only by default. Writes limited to what the task needs, enforced by credentials, not by instructions in a prompt.</li>
+        <li><strong>Retries are safe.</strong> Idempotent writes and a dry-run mode, because agents retry.</li>
+        <li><strong>The audit trail names both.</strong> Which person asked, which agent acted, what changed.</li>
+      </ol>
+
+      <h2>How we apply it on the platform</h2>
+      <p>My team builds the platform that Tacton's product teams ship on. We treat agents as a second kind of user of that platform:</p>
+      <ul>
+        <li>Requests that used to be tickets to my team, such as AWS access, onboarding a repository to release CI or drafting a production change request, are now agent skills.</li>
+        <li>The agent works through the same paved paths as a person: a GitOps merge request, an SSO role, the developer portal, which is open to agents through MCP.</li>
+        <li>Every change still goes through merge-request review, so the audit trail behind our ISO/IEC 27001 and SOC 2 controls stays the same.</li>
+      </ul>
+      <p>This is part of how the engineering department doubled in size while the platform team stayed the same size.</p>
+
+      <h2>What stays with people</h2>
+      <p>Agents take over the clicking, not the decisions. Priorities, design trade-offs, approving a production change and owning the outcome stay with people. A good agent-first tool makes those decisions easier to see and faster to approve.</p>
+
+      <h2>What I would build next</h2>
+      <p>New internal tools start with the API and the MCP server. The UI comes after, and it is designed for review: what the agent did, why, and a clear approve or reject. A tool that can only be used by clicking is already behind.</p>
+      <p class="byline">Mahmoud Adel is an engineering manager for platform engineering at Tacton in Stockholm. <a href="/">About</a> · <a href="/resume/">Resume</a></p>
+    </article>
+  </main>
+
+  <footer>
+    <a href="/posts/">All notes</a> · <a href="/feed.xml">feed</a>
+  </footer>
+</body>
+</html>
