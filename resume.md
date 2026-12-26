@@ -7,20 +7,19 @@ Engineering Manager, Platform Engineering · Self-service through AI · Stockhol
 - GitHub: https://github.com/maksimize
 - Email: mahmoud.adel@gmail.com
 - PDF: https://mahmoud.se/resume/mahmoud-adel-resume.pdf
-- Updated: 2026-12-21
+- Updated: 2026-12-26
 
 ## Summary
 
-Engineering manager for platform engineering at Tacton. Leads the team that runs the AWS and
+Engineering manager for platform engineering. Leads the team that runs the AWS and
 Kubernetes platform product teams ship on, and is moving it from ticket-driven work to
 self-service through AI: an engineer asks an agent, and the agent works through the platform's
 paved paths under the same guardrails and review as a person.
 
 15 years in tech, the last 10 in platform, DevOps and cloud; 6 leading teams, 3 as an
-engineering manager; hands-on throughout. At Tacton, the engineering department doubled in size without the platform
-team growing. Leads AI adoption across engineering, runs AI
-agents in production, owns the platform side of ISO/IEC 27001 and SOC 2 Type II, and owns the
-cloud budget.
+engineering manager; hands-on throughout. Supported a doubling of the engineering department
+without growing the platform team. Leads AI adoption across engineering, runs AI agents in
+production, owns the platform side of ISO/IEC 27001 and SOC 2 Type II, and owns the cloud budget.
 
 ## Experience
 
